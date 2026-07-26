@@ -1,9 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using MicroClientes.API.Data;
+using MicroClientes.API.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
-
-// Add services to the container.
 
 builder.Services.AddControllers();
 
@@ -13,12 +12,14 @@ builder.Services.AddDbContext<AppDbContext>(options =>
     )
 );
 
+// Registrar el Repository
+builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
+
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();

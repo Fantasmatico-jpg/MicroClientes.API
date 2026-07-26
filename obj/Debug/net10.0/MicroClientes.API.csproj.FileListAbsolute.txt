@@ -159,3 +159,4 @@ C:\AppDistributivas\MicroClientes.API\obj\Debug\net10.0\refint\MicroClientes.API
 C:\AppDistributivas\MicroClientes.API\obj\Debug\net10.0\MicroClientes.API.pdb
 C:\AppDistributivas\MicroClientes.API\obj\Debug\net10.0\MicroClientes.API.genruntimeconfig.cache
 C:\AppDistributivas\MicroClientes.API\obj\Debug\net10.0\ref\MicroClientes.API.dll
+C:\AppDistributivas\MicroClientes.API\obj\Debug\net10.0\MicroClientes.API.sourcelink.json
