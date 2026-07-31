@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MicroClientes.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f10be996eed826f6976162979a4e9e92b762ab79")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d5103eb70147e094c8357cedec2f8a560a89205")]
 [assembly: System.Reflection.AssemblyProductAttribute("MicroClientes.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MicroClientes.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
