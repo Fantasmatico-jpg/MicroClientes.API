@@ -29,10 +29,9 @@ services:
       retries: 10
       start_period: 30s
 
-
   microclientes-api:
     build:
-      context: ./MicroClientes.API
+      context: .
       dockerfile: Dockerfile
 
     image: microclientes-api:1.0
@@ -60,11 +59,9 @@ services:
     networks:
       - net-app-distribuidas
 
-
 networks:
   net-app-distribuidas:
     driver: bridge
-
 
 volumes:
   sql_clientes_data:
