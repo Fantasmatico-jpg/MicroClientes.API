@@ -1,0 +1,14 @@
+_format_version: "3.0"
+_transform: true
+
+services:
+
+  - name: microclientes-service
+    url: http://microclientes-api:8080/api/Clientes
+
+    routes:
+
+      - name: microclientes-route
+        paths:
+          - /clientes
+        strip_path: true

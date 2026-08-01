@@ -31,11 +31,7 @@ services:
 
 
   microclientes-api:
-    build:
-      context: ./MicroClientes.API
-      dockerfile: Dockerfile
-
-    image: microclientes-api:1.0
+    image: kenwaylabs/microclientes-api:1.0
     container_name: microclientes-api
     restart: unless-stopped
 
@@ -56,6 +52,34 @@ services:
     depends_on:
       service-sql:
         condition: service_healthy
+
+    networks:
+      - net-app-distribuidas
+
+
+  kong:
+    image: kong:3.9
+    container_name: kong-gateway
+    restart: unless-stopped
+
+    environment:
+      KONG_DATABASE: "off"
+      KONG_DECLARATIVE_CONFIG: /kong/declarative/kong.yml
+      KONG_PROXY_ACCESS_LOG: /dev/stdout
+      KONG_ADMIN_ACCESS_LOG: /dev/stdout
+      KONG_PROXY_ERROR_LOG: /dev/stderr
+      KONG_ADMIN_ERROR_LOG: /dev/stderr
+      KONG_ADMIN_LISTEN: 0.0.0.0:8001
+
+    ports:
+      - "8000:8000"
+      - "8001:8001"
+
+    volumes:
+      - ./kong.yml:/kong/declarative/kong.yml:ro
+
+    depends_on:
+      - microclientes-api
 
     networks:
       - net-app-distribuidas
