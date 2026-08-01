@@ -29,7 +29,6 @@ services:
       retries: 10
       start_period: 30s
 
-
   microclientes-api:
     image: kenwaylabs/microclientes-api:1.0
     container_name: microclientes-api
@@ -55,7 +54,6 @@ services:
 
     networks:
       - net-app-distribuidas
-
 
   kong:
     image: kong:3.9
@@ -84,11 +82,9 @@ services:
     networks:
       - net-app-distribuidas
 
-
 networks:
   net-app-distribuidas:
     driver: bridge
-
 
 volumes:
   sql_clientes_data:
